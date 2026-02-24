@@ -1,0 +1,2 @@
+# iniciodetudo
+aqui "starta" tudo
